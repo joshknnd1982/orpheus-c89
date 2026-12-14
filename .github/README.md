@@ -21,7 +21,7 @@ The add-on is built on Windows with `NVDA\build_addon.bat` and both MinGW-w64 to
 
 ## Original files needed
 
-The Orpheus language (`LANGUAGE/*.TTS`) and sound effect (`SFX/`) files are needed to run the engine and to build the add-on. They are not in this repository. The released add-on includes them.
+The Orpheus language (`LANGUAGE/*.TTS`) and sound effect (`SFX/`) files are needed to run the engine and to build the add-on. They are in `data/`. To build the add-on, run `set ORPHEUS_DIR=..\data` in the `NVDA` folder first.
 
 ## Documentation
 
